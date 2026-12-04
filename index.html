@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Form</title>
+</head>
+<body>
+  <center><h2>แบบสอบถาม</h2></center>
+  <hr>
+
+  <form action="#" method="post">
+    <table align="center" style="background-color: #66FFCC	;" width="450">
+      <tr>
+        <td colspan="2"><b>ข้อมูลผู้ตอบแบบสอบถาม</b></td>
+      </tr>
+      <tr>
+        <td width="120"><label for="name"><b>ชื่อ-นามสกุล</b></label></td>
+        <td><input type="text" id="name" name="name" required size="40"></td>
+      </tr>
+      <tr>
+        <td width="120"><label for="idstudent"><b>รหัสนักศึกษา</b></label></td>
+        <td><input type="text" id="idstudent" name="idstudent" required size="40"></td>
+      </tr>
+      <tr>
+        <td><b>เพศ</b></td>
+        <td>
+          <input type="radio" id="female" name="gender" value="Female" required>
+          <label for="female">หญิง</label>
+          <input type="radio" id="male" name="gender" value="Male" required>
+          <label for="male">ชาย</label>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="faculty"><b>สังกัดคณะ</b></label></td>
+        <td>
+          <select id="faculty" name="faculty" size="11">
+            <option value="วิทยาศาสตร์">วิทยาศาสตร์</option>
+            <option value="วิทยาการคอมพิวเตอร์">วิทยาการคอมพิวเตอร์</option>
+            <option value="ครุศาสตร์">ครุศาสตร์</option>
+            <option value="บริหารธุรกิจและการจัดการ">บริหารธุรกิจและการจัดการ</option>
+            <option value="มนุษยศาสตร์">มนุษยศาสตร์</option>
+            <option value="เทคโนโลยีอุตสาหกรรม">เทคโนโลยีอุตสาหกรรม</option>
+            <option value="เกษตรศาสตร์">เกษตรศาสตร์</option>
+            <option value="พยาบาลศาสตร์">พยาบาลศาสตร์</option>
+            <option value="สาธารณสุขศาสตร์">สาธารณสุขศาสตร์</option>
+            <option value="แพทย์แผนไทยและทางเลือก">แพทย์แผนไทยและทางเลือก</option>
+            <option value="นิติศาสตร์">นิติศาสตร์</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2"><b>แม่สีที่ชื่นชอบ</b></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <input type="checkbox" id="color-red" name="favoriteColor" value="red">
+          <label for="color-red">สีแดง</label>
+          <input type="checkbox" id="color-green" name="favoriteColor" value="green">
+          <label for="color-green">สีเขียว</label>
+          <input type="checkbox" id="color-blue" name="favoriteColor" value="blue">
+          <label for="color-blue">สีน้ำเงิน</label>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2"><b>ผลไม้ที่ชื่นชอบ</b></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <input type="checkbox" id="fruit-mango" name="favoritefruit" value="mango">
+          <label for="fruit-mango">มะม่วง</label>
+          <input type="checkbox" id="fruit-sweetsop" name="favoritefruit" value="sweetsop">
+          <label for="fruit-sweetsop">น้อยหน่า</label>
+          <input type="checkbox" id="fruit-durian" name="favoritefruit" value="durian">
+          <label for="fruit-durian">ทุเรียน</label><br>
+          <input type="checkbox" id="fruit-longan" name="favoritefruit" value="longan">
+          <label for="fruit-longan">ลำไย</label>
+          <input type="checkbox" id="fruit-guava" name="favoritefruit" value="Guava">
+          <label for="fruit-guava">ฝรั่ง</label>
+          <input type="checkbox" id="fruit-watermelon" name="favoritefruit" value="watermelon">
+          <label for="fruit-watermelon">แตงโม</label>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2"><b>อาหารที่ชื่นชอบ</b></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <input type="checkbox" id="food-tomyumgoong" name="favoritefood" value="TomYumGoong">
+          <label for="food-tomyumgoong">ต้มยำกุ้ง</label>
+          <input type="checkbox" id="food-omelette" name="favoritefood" value="Omelette">
+          <label for="food-omelette">ไข่เจียวหมูสับ</label>
+          <input type="checkbox" id="food-tomkhakai" name="favoritefood" value="Tomkhakai">
+          <label for="food-tomkhakai">แกงข่าไก่</label><br>
+          <input type="checkbox" id="food-chickengreencurry" name="favoritefood" value="ChickenGreenCurry">
+          <label for="food-chickengreencurry">แกงเขียวหวานไก่</label>
+          <input type="checkbox" id="food-padthai" name="favoritefood" value="PadThai">
+          <label for="food-padthai">ผัดไทย</label>
+          <input type="checkbox" id="food-radna" name="favoritefood" value="CrispyNoodleswithShrimpGravy">
+          <label for="food-radna">ราดหน้าหมี่กรอบ</label>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <center><input type="submit" value="บันทึก"></center>
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
